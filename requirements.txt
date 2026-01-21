@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+plotly
+matplotlib
+sqlalchemy
+openpyxl
+xlrd
+xlsxwriter
+pymysql
+psycopg2-binary
+pyodbc
+reportlab
+fpdf2
